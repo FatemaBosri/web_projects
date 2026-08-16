@@ -1,0 +1,234 @@
+:root {
+  --color-ink: #1f2420;
+  --color-ink-darker: #141712;
+  --color-rust: #b3502b;
+  --color-rust-dark: #8f3f21;
+  --color-gold: #c9a227;
+  --color-parchment: #f3ece0;
+  --color-parchment-alt: #ece2d0;
+  --color-text: #2a241f;
+  --color-muted: #746b5e;
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-text);
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: "Playfair Display", "Georgia", serif;
+}
+
+a {
+  color: var(--color-rust);
+}
+
+a:hover {
+  color: var(--color-gold);
+}
+
+/* Navbar */
+.navbar-archive {
+  background-color: var(--color-ink);
+  border-bottom: 3px solid var(--color-gold);
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.navbar-archive .navbar-brand {
+  color: var(--color-parchment);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+}
+
+.navbar-archive .nav-link {
+  color: var(--color-parchment-alt);
+  letter-spacing: 0.03em;
+  margin-left: 0.35rem;
+  position: relative;
+}
+
+.navbar-archive .nav-link.active {
+  color: var(--color-gold);
+  font-weight: 600;
+}
+
+.navbar-archive .nav-link:hover {
+  color: var(--color-rust);
+}
+
+/* Footer */
+.footer-archive {
+  background-color: var(--color-ink-darker);
+  color: var(--color-parchment-alt);
+  padding: 3.5rem 0 1.75rem;
+}
+
+.footer-archive h5 {
+  color: var(--color-gold);
+  font-size: 1.05rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-archive p,
+.footer-archive li {
+  color: rgba(243, 236, 224, 0.75);
+  font-size: 0.92rem;
+}
+
+.footer-archive a {
+  color: var(--color-parchment-alt);
+  text-decoration: none;
+}
+
+.footer-archive a:hover {
+  color: var(--color-rust);
+}
+
+.footer-archive .footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(243, 236, 224, 0.25);
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+.footer-archive .footer-social a:hover {
+  border-color: var(--color-rust);
+  background-color: var(--color-rust);
+  color: var(--color-ink-darker);
+}
+
+.footer-archive hr {
+  border-color: rgba(243, 236, 224, 0.15);
+  margin: 2rem 0 1.25rem;
+}
+
+.footer-archive .footer-bottom {
+  color: rgba(243, 236, 224, 0.55);
+  font-size: 0.85rem;
+}
+
+/* Headings & sections */
+.section-heading {
+  color: var(--color-ink);
+  border-bottom: 3px solid var(--color-rust);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+  margin-bottom: 1.75rem;
+  font-weight: 700;
+}
+
+/* Buttons */
+.btn-archive {
+  background-color: var(--color-rust);
+  border-color: var(--color-rust);
+  color: var(--color-parchment);
+  border-radius: 2px;
+  letter-spacing: 0.02em;
+}
+
+.btn-archive:hover {
+  background-color: var(--color-rust-dark);
+  border-color: var(--color-rust-dark);
+  color: var(--color-parchment);
+}
+
+.btn-outline-archive {
+  background-color: transparent;
+  border-color: var(--color-rust);
+  color: var(--color-rust);
+  border-radius: 2px;
+}
+
+.btn-outline-archive:hover {
+  background-color: var(--color-rust);
+  color: var(--color-parchment);
+}
+
+/* Cards */
+.card-archive {
+  border: none;
+  border-top: 3px solid var(--color-gold);
+  box-shadow: 0 4px 16px rgba(20, 23, 18, 0.08);
+  background-color: #ffffff;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero-archive {
+  background-color: var(--color-ink);
+  color: var(--color-parchment);
+  padding: 4.5rem 0;
+}
+
+.hero-archive p {
+  color: rgba(243, 236, 224, 0.88);
+}
+
+.hero-cover {
+  position: relative;
+  background-image: url("../assets/images/gallery/events1-7march-speech.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 7rem 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(20, 23, 18, 0.92), rgba(143, 63, 33, 0.78));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 2.75rem;
+  border-left: 4px solid var(--color-gold);
+  padding-left: 1rem;
+}
+
+.hero-credit {
+  color: rgba(243, 236, 224, 0.55);
+}
+
+.icon-archive {
+  color: var(--color-rust);
+}
+
+.gallery-thumb {
+  cursor: pointer;
+  border: 1px solid rgba(31, 36, 32, 0.12);
+  border-radius: 3px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-thumb:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(20, 23, 18, 0.18);
+}
+
+.gallery-modal-img {
+  max-width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.gallery-modal-img.zoomed {
+  transform: scale(1.6);
+}
+
+.gallery-modal-wrap {
+  overflow: hidden;
+  text-align: center;
+}
